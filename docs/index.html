@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>성수, 쉼의 생태계 마스터플랜</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Square:wght@400;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Nanum Square', sans-serif;
+            background-color: #f8fafc; /* Slate 50 */
+            color: #1e293b; /* Slate 800 */
+        }
+        .slide-container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 2rem auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 1px solid #e2e8f0; /* Slate 200 */
+        }
+        .slide {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            background-color: #ffffff;
+            background-size: cover;
+            background-position: center;
+        }
+        .slide-content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 6%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .slide-header {
+            position: absolute;
+            top: 5%;
+            left: 5%;
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #64748b; /* Slate 500 */
+        }
+        .title-text {
+            font-weight: 800;
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            line-height: 1.25;
+            color: #0f172a; /* Slate 900 */
+        }
+        .subtitle-text {
+            font-weight: 700;
+            font-size: clamp(1rem, 2.5vw, 1.75rem);
+            margin-top: 1.5rem;
+            color: #475569; /* Slate 600 */
+        }
+        .content-title {
+            font-weight: 800;
+            font-size: clamp(1.8rem, 4vw, 3rem);
+            margin-bottom: 2rem;
+            color: #0f172a; /* Slate 900 */
+        }
+        .content-body {
+            font-size: clamp(0.9rem, 1.8vw, 1.25rem);
+            line-height: 1.8;
+            max-width: 800px;
+            color: #334155; /* Slate 700 */
+        }
+        .card {
+            background-color: rgba(255, 255, 255, 0.8);
+            border: 1px solid #e2e8f0; /* Slate 200 */
+            border-radius: 0.75rem;
+            padding: 2rem;
+            text-align: left;
+            backdrop-filter: blur(10px);
+        }
+        .card-title {
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: #1e293b; /* Slate 800 */
+            margin-bottom: 1rem;
+        }
+        .card-text {
+            font-size: 1rem;
+            color: #475569; /* Slate 600 */
+        }
+        .bg-pattern {
+            background-color: #f8fafc; /* Slate 50 */
+            background-image: radial-gradient(#cbd5e1 0.5px, transparent 0.5px);
+            background-size: 15px 15px;
+        }
+        .highlight-blue {
+            background-color: #eff6ff; /* Blue 50 */
+            color: #1e40af; /* Blue 800 */
+            padding: 0.2rem 0.6rem;
+            border-radius: 0.3rem;
+            font-weight: 800;
+        }
+        .highlight-green {
+            background-color: #f0fdf4; /* Green 50 */
+            color: #166534; /* Green 800 */
+            padding: 0.2rem 0.6rem;
+            border-radius: 0.3rem;
+            font-weight: 800;
+        }
+        .split-slide {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            padding: 0;
+            text-align: left;
+        }
+        .split-content {
+            padding: 8%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .split-image {
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container">
+        <!-- Slide 1: Title -->
+        <div class="slide bg-pattern">
+            <div class="slide-content">
+                <h1 class="title-text">성수, 쉼의 생태계</h1>
+                <p class="subtitle-text">비움으로 숨 쉬고, 채움으로 감각하는 도시의 새로운 경험</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: The Unified Vision -->
+        <div class="slide">
+            <div class="slide-content">
+                <h2 class="content-title">하나의 생태계, 두 가지 쉼</h2>
+                <p class="content-body mb-10">
+                    우리는 성수동 곳곳에 두 종류의 쉼터를 제안합니다.<br>
+                    하나는 모든 것을 <span class="highlight-blue">비워내어</span> 얻는 완전한 자유의 쉼터,<br>
+                    다른 하나는 오감을 <span class="highlight-green">채워주어</span> 얻는 깊은 몰입의 쉼터입니다.<br>
+                    이 두 공간은 분리된 것이 아니라, 도시 속에서 당신의 리듬에 맞춰 경험하는 하나의 '힐링 생태계'입니다.
+                </p>
+            </div>
+            <div class="slide-header">01</div>
+        </div>
+
+        <!-- Slide 3: The Lungs of Seongsu (Emptiness) -->
+        <div class="slide">
+            <div class="slide-content split-slide">
+                <div class="split-image" style="background-image: url('https://placehold.co/800x900/e0e7ff/4338ca?text=비움의+공간');"></div>
+                <div class="split-content">
+                    <h2 class="content-title text-4xl">도시의 폐(肺): <br><span class="highlight-blue">'비움'의 공간</span></h2>
+                    <p class="content-body">
+                        5-6개의 부지를 매입하여, 어떤 시설이나 프로그램도 없이 온전히 비워냅니다. 
+                        이곳은 목적 없는 자유를 위한 공간입니다. 멍하니 하늘을 보고, 벤치에 눕고, 잠시 생각에 잠겨도 좋습니다. 
+                        상업 도시 성수동의 가장 값비싼 땅에, 가장 값없는 행위인 '아무것도 하지 않을 자유'를 선물합니다.
+                    </p>
+                </div>
+            </div>
+            <div class="slide-header">02</div>
+        </div>
+
+        <!-- Slide 4: The Heart of Seongsu (Fullness) -->
+        <div class="slide">
+            <div class="slide-content split-slide">
+                <div class="split-content">
+                    <h2 class="content-title text-4xl">도시의 심장(心): <br><span class="highlight-green">'채움'의 공간</span></h2>
+                    <p class="content-body">
+                        본사를 포함한 사옥들의 저층부는 '내면을 채우는' 복합문화공간이 됩니다. 
+                        외부의 자극을 차단하고, 자신의 감각에 깊이 몰입하는 경험을 제공합니다. 
+                        이곳에서의 '채움'은 소유가 아닌, 감각의 회복과 사색의 시간을 의미합니다.
+                    </p>
+                </div>
+                <div class="split-image" style="background-image: url('https://placehold.co/800x900/dcfce7/14532d?text=채움의+공간');"></div>
+            </div>
+            <div class="slide-header">03</div>
+        </div>
+        
+        <!-- Slide 5: 'Chae-um' Space 1: Sound Library -->
+        <div class="slide" style="background-color: #f3f4f6;">
+            <div class="slide-content">
+                <h2 class="content-title">'채움'의 공간 제안 Ⅰ: <span class="text-gray-600">사운드 라이브러리</span></h2>
+                <p class="content-body mb-8">소음으로 가득 찬 도시에서 '소리'를 통한 명상을 제안합니다. 세상의 모든 소음이 차단된 공간에서, 오직 자연의 소리, 백색 소음, 앰비언트 사운드에만 귀 기울이며 청각적 안정을 찾습니다.</p>
+                <img src="https://placehold.co/800x300/e5e7eb/4b5563?text=Sound+Pods+with+Headphones" class="rounded-lg shadow-md">
+            </div>
+            <div class="slide-header">04</div>
+        </div>
+
+        <!-- Slide 6: 'Chae-um' Space 2: Scent Archive -->
+        <div class="slide" style="background-color: #fefce8;">
+            <div class="slide-content">
+                <h2 class="content-title">'채움'의 공간 제안 Ⅱ: <span class="text-yellow-800">향기 아카이브</span></h2>
+                <p class="content-body mb-8">가장 원초적인 감각인 '후각'을 통해 기억과 감정을 깨웁니다. 흙내음, 숲의 향, 오래된 책의 향기 등 의도적으로 연출된 향기 속을 거닐며, 잠들어 있던 내면의 감각을 자극합니다.</p>
+                <img src="https://placehold.co/800x300/fde68a/854d0e?text=Minimalist+Space+with+Scent+Diffusers" class="rounded-lg shadow-md">
+            </div>
+            <div class="slide-header">05</div>
+        </div>
+
+        <!-- Slide 7: 'Chae-um' Space 3: Analogue Lounge -->
+        <div class="slide" style="background-color: #fdf2f8;">
+            <div class="slide-content">
+                <h2 class="content-title">'채움'의 공간 제안 Ⅲ: <span class="text-pink-800">아날로그 라운지</span></h2>
+                <p class="content-body mb-8">모든 디지털 기기를 잠시 내려놓는 '디지털 디톡스' 공간입니다. 와이파이도, 콘센트도 없습니다. 대신 종이와 펜, 책, 간단한 목공 도구 등이 비치되어, 손의 감각을 통해 사색과 창작의 즐거움을 되찾습니다.</p>
+                <img src="https://placehold.co/800x300/fce7f3/9d2449?text=People+Writing,+Drawing,+Reading+Books" class="rounded-lg shadow-md">
+            </div>
+            <div class="slide-header">06</div>
+        </div>
+        
+        <!-- Slide 8: 'Chae-um' Space 4: Museum of Light & Shadow -->
+        <div class="slide" style="background-color: #fafafa;">
+             <div class="slide-content">
+                <h2 class="content-title">'채움'의 공간 제안 Ⅳ: <span class="text-gray-700">빛과 그림자 미술관</span></h2>
+                <p class="content-body mb-8">작품이 아닌, '빛' 그 자체가 주인공인 공간입니다. 시간에 따라 변하는 자연광이 만들어내는 그림자의 움직임을 멍하니 바라보며, 느리게 흘러가는 시간의 흐름을 온전히 체험합니다.</p>
+                <img src="https://placehold.co/800x300/e5e5e5/404040?text=Sunlight+creating+patterns+in+an+empty+room" class="rounded-lg shadow-md">
+            </div>
+            <div class="slide-header">07</div>
+        </div>
+
+        <!-- Slide 9: Ecosystem Map & User Journey -->
+        <div class="slide bg-pattern">
+            <div class="slide-content">
+                <h2 class="content-title">당신만의 '쉼'의 여정</h2>
+                <p class="content-body mb-8">'쉼의 생태계' 안에서 정해진 동선은 없습니다. 당신의 마음에 따라 자유롭게 여정을 설계해보세요.</p>
+                <img src="https://placehold.co/1000x450/ffffff/333333?text=Seongsu+Healing+Ecosystem+Map" alt="생태계 지도" class="rounded-lg shadow-xl">
+                <p class="mt-4 text-sm text-gray-600">예: '사운드 라이브러리'에서 생각을 비운 뒤, '비움의 공터'에 누워 구름을 본다.</p>
+            </div>
+            <div class="slide-header">08</div>
+        </div>
+
+        <!-- Slide 10: The Single Message -->
+        <div class="slide" style="background-color: #1e293b;">
+            <div class="slide-content">
+                <p class="text-5xl md:text-7xl font-800 leading-snug text-white">
+                    "성수에서는,<br>
+                    잠시 모든 것을<br>
+                    멈춰도 괜찮습니다."
+                </p>
+                <p class="subtitle-text text-slate-300 mt-8">이것이 '쉼의 생태계'가 전하는 단 하나의 메시지입니다.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
